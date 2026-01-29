@@ -1,0 +1,78 @@
+.fp {
+  width: 100%;
+  max-width: 1024px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  z-index: 1;
+  overflow-x: auto;
+  font-family: 'Roboto';
+  padding: 10px;
+}
+.fp::-webkit-scrollbar {
+  display: none;
+}
+
+.fpItem{
+  position: relative;
+  flex: 1;
+  gap: 10px;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.fpImg{
+  width: 230px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: all 0.3s;
+}
+.fpImg:hover{
+  transform: scale((1.05));
+}
+
+.fpName{
+  color: #333;
+  font-weight: bold;
+}
+
+.fpCity{
+  font-weight: 300;
+  text-transform: capitalize;
+  color: rgb(101, 100, 100);
+}
+
+.fpPrice{
+  font-weight: 500;
+}
+
+.fpRating>button{
+  background-color: #003580;
+  color: white;
+  border: none;
+  padding: 3px;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.fpRating>span{
+  font-size: 14px;
+}
+
+@media (max-width : 751px) {
+    .fp{
+      width: 95%;
+      display: flex;
+      overflow-x: auto;
+    }
+    .fpItem{
+      padding: 5px;
+    }
+    .fpImg{
+      width: 200px;
+      height: 200px;
+    }
+}
